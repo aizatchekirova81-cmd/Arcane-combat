@@ -1,0 +1,6 @@
+{
+  "item.arcanecombat.iron_longsword": "Железный длинный меч",
+  "item.arcanecombat.knight_sword": "Рыцарский меч",
+  "item.arcanecombat.greatsword": "Двуручный меч",
+  "hud.arcanecombat.status": "Выносливость %s | Комбо %s"
+}

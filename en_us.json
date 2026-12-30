@@ -1,0 +1,6 @@
+{
+  "item.arcanecombat.iron_longsword": "Iron Longsword",
+  "item.arcanecombat.knight_sword": "Knight Sword",
+  "item.arcanecombat.greatsword": "Greatsword",
+  "hud.arcanecombat.status": "Stamina %s | Combo %s"
+}
